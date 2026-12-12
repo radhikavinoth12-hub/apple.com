@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Apple </title>
+    <link rel="stylesheet" href="style.css">
+     <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <div class="topnav">
+        <a href="homepage.html">Home</a>
+        <a href="services.html">Support</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#blog">Blog</a>
+        <a href="faq.html">FAQ</a>
+        <a href="#login">Login</a>
+        <a href="#register">Register</a>
+         <a href="learnmoreIphone.html">Iphone</a>
+        <a href="learnmoreipad.html">Ipad</a>
+        <a href="learnmoremac.html">Mackbook</a>
+                <a href="EndlessEntertainment.html">Entertainment</a>
+         <button id="theme-toggle" aria-label="Toggle dark mode">🌙 Dark Mode</button>
+    </div>
+    <h1>Contact Information for any Questions</h1>
+    <p>• Sales and Product Inquiries (Consumer Store & Media Helpline): 133 622
+• Corporate Address: PO Box A2629, Sydney South NSW 1235</p><p>
+    • Education and Small Business Store: 1300 369 095
+</p>
+<p>• Corporate Phone: 133 511</p>
+<p>• Accessibility Support: (61) 1-300-365-083</p>
+<p>• Corporate Address: PO Box A2629, Sydney South NSW 1235</p>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLZSLmz_jIU8_m4MwExydT8DFoVfapR1_cCG475URCMg&s=10">
+
+
+  <script>
+    const toggleBtn = document.getElementById('theme-toggle');
+    const body = document.body;
+
+    // Check if the user previously chose dark mode
+    if (localStorage.getItem('theme') === 'dark') {
+      body.classList.add('dark-mode');
+      toggleBtn.textContent = '☀️ Light Mode';
+    }
+
+    // Listen for button clicks
+    toggleBtn.addEventListener('click', () => {
+      body.classList.toggle('dark-mode');
+
+      // Update button text and save preference
+      if (body.classList.contains('dark-mode')) {
+        toggleBtn.textContent = '☀️ Light Mode';
+        localStorage.setItem('theme', 'dark');
+      } else {
+        toggleBtn.textContent = '🌙 Dark Mode';
+        localStorage.setItem('theme', 'light');
+      }
+    });
+  </script>
+
+</body>
+
+
+</html>

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Apple </title>
+    <link rel="stylesheet" href="style.css">
+     <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+            * { box-sizing: border-box; }
+
+    /* Slideshow container */
+    .slideshow-container {
+      max-width: 800px;
+      position: relative;
+      margin: auto;
+      overflow: hidden;
+      border-radius: 8px;
+    }
+
+    /* Hide the images by default */
+    .slide {
+      display: none;
+    }
+
+    .slide img {
+      width: 100%;
+      height: 450px;
+      object-fit: cover;
+      vertical-align: middle;
+    }
+
+    /* Next & previous buttons */
+    .prev, .next {
+      cursor: pointer;
+      position: absolute;
+      top: 50%;
+      width: auto;
+      padding: 16px;
+      margin-top: -22px;
+      color: white;
+      font-weight: bold;
+      font-size: 18px;
+      background-color: rgba(0, 0, 0, 0.4);
+      border: none;
+      user-select: none;
+      transition: 0.3s ease;
+    }
+
+    .next {
+      right: 0;
+      border-radius: 3px 0 0 3px;
+    }
+
+    .prev {
+      left: 0;
+      border-radius: 0 3px 3px 0;
+    }
+
+    .prev:hover, .next:hover {
+      background-color: rgba(0, 0, 0, 0.8);
+    }
+
+    /* Caption text */
+    .caption {
+      color: #f2f2f2;
+      font-size: 16px;
+      padding: 12px;
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      text-align: center;
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    /* Dots/indicators */
+    .dots-container {
+      text-align: center;
+      margin-top: 12px;
+    }
+
+    .dot {
+      cursor: pointer;
+      height: 12px;
+      width: 12px;
+      margin: 0 4px;
+      background-color: #bbb;
+      border-radius: 50%;
+      display: inline-block;
+      transition: background-color 0.3s ease;
+    }
+
+    .active, .dot:hover {
+      background-color: #333;
+    }
+
+    /* Fading animation */
+    .fade {
+      animation: fadeEffect 0.8s;
+    }
+
+    @keyframes fadeEffect {
+      from { opacity: 0.4; }
+      to { opacity: 1; }
+    }
+        .pimg1,
+        .pimg2,
+        .pimg3 {
+
+            position: relative;
+
+            opacity: 0.70;
+
+            background-position: center;
+
+            background-size: cover;
+
+            background-repeat: no-repeat;
+
+            background-attachment: fixed;
+
+        }
+
+        .pimg1 {
+
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSAggsEgFVWmP-1z380u1Pxc9nY_aG-Nm-_kzvVDjG9A&s=10');
+
+            min-height: 500px;
+
+        }
+
+        .pimg2 {
+
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIpFa1sz4LBm6KEX_8RfVT7gAEwamAk8NlBZsLEUGgOw&s=10');
+
+            min-height: 500px;
+
+        }
+
+        .pimg3 {
+
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc8Vt8eoKjRoIyHo0zldLIY5xzUYCgHk_1GZzayifgJASx3pguthFjtQI&s=10');
+
+            min-height: 500px;
+
+        }
+
+        .section {
+
+            text-align: center;
+
+            padding: 50px 80px;
+
+        }
+
+        .section-light {
+
+            background-color: #f4f4f4;
+
+            color: #666;
+
+        }
+
+        .section-dark {
+
+            background-color: #282e34;
+
+            color: #ddd;
+
+        }
+
+        .ptext {
+
+            position: absolute;
+
+            top: 50%;
+
+            width: 100%;
+
+            text-align: center;
+
+            color: #000;
+
+            font-size: 27px;
+
+            letter-spacing: 8px;
+
+            text-transform: uppercase;
+
+        }
+
+        .ptext .border {
+
+            background-color: #111;
+
+            color: #fff;
+
+            padding: 20px;
+
+        }
+
+        .ptext .border-trans {
+
+            background-color: transparent;
+
+        }
+
+        @media (max-width: 500px) {
+
+            .pimg1,
+            .pimg2,
+            .pimg3 {
+
+                background-attachment: scroll;
+
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="topnav">
+        <a href="homepage.html">Home</a>
+                <a href="about.html">About</a>
+        <a href="learnmoreIphone.html">Iphone</a>
+        <a href="learnmoreipad.html">Ipad</a>
+        <a href="learnmoremac.html">Mackbook</a>
+                <a href="EndlessEntertainment.html">Entertainment</a>
+                        <a href="faq.html">FAQ</a>
+                                <a href="services.html">Support</a>
+        <a href="login.html">Login</a>
+         <button id="theme-toggle" aria-label="Toggle dark mode">🌙 Dark Mode</button>
+    </div>
+    <div class="pimg1">
+        <div class="ptext">
+            <span class="border-trans">Iphone </span>
+        </div>
+    </div>
+    <section class="section section-dark">
+        <h2>Iphone</h2>
+        <p>Meet the most powerful Phone lineup ever.
+        </p>
+        <a href="buypage.html">Buy</a>
+        <a href="learnmoreIphone.html">Learn More</a>
+    </section>
+    <div class="pimg2">
+        <div class="ptext">
+            <span class="border-trans">Ipad</span>
+        </div>
+    </div>
+    <section class="section section-dark">
+        <h2>Ipad</h2>
+        <p>
+            Lovable Drawable Magical
+        </p>
+        <a href="buypage.html">Buy</a>
+        <a href="learnmoreipad.html">Learn More</a>
+    </section>
+    <div class="pimg3">
+        <div class="ptext">
+            <span class="border-trans">Mackbook</span>
+        </div>
+    </div>
+    <section class="section section-dark">
+        <h2>Mackbook</h2>
+        <p>
+            Amazing Mackbook Suprising Price
+        </p>
+        <a href="buypage.html">Buy</a>
+        <a href="learnmoremac.html">Learn More</a>
+    </section>
+  
+
+  <script>
+    const toggleBtn = document.getElementById('theme-toggle');
+    const body = document.body;
+
+    // Check if the user previously chose dark mode
+    if (localStorage.getItem('theme') === 'dark') {
+      body.classList.add('dark-mode');
+      toggleBtn.textContent = '☀️ Light Mode';
+    }
+
+    // Listen for button clicks
+    toggleBtn.addEventListener('click', () => {
+      body.classList.toggle('dark-mode');
+
+      // Update button text and save preference
+      if (body.classList.contains('dark-mode')) {
+        toggleBtn.textContent = '☀️ Light Mode';
+        localStorage.setItem('theme', 'dark');
+      } else {
+        toggleBtn.textContent = '🌙 Dark Mode';
+        localStorage.setItem('theme', 'light');
+      }
+    });
+  </script>
+  <center>
+  <h2>Endless Entertainment</h2>
+  </center>
+  <div class="slideshow-container">
+
+    <div class="slide fade">
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/Features/v4/69/92/07/69920774-cdc9-8bf1-c03d-24dda7780d2e/4143c92f-c854-46c0-9a0e-da9d632b0654.png/980x522sr.jpg" alt="Soccer">
+      <div class="caption">Sports</div>
+    </div>
+
+    <div class="slide fade">
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f2/63/a7/f263a72a-6efb-66af-cc28-ac5b036acd62/2fa2d9f2-4bcc-4ca5-a248-ae8ed8e5cdd5.png/980x522sr.jpg" alt="Racing">
+      <div class="caption">Racing</div>
+    </div>
+
+    <div class="slide fade">
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/U9-SYh_2jKtYnfk0-zciDA/980x522sr.jpg" alt="Movies">
+      <div class="caption">Movies and Crime Shows</div>
+    </div>
+
+    <!-- Navigation Buttons -->
+    <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+    <button class="next" onclick="changeSlide(1)">&#10095;</button>
+  </div>
+
+  <!-- Navigation Dots -->
+  <div class="dots-container">
+    <span class="dot" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+  </div>
+
+  <script>
+    let slideIndex = 1;
+    showSlides(slideIndex);
+
+    // Next/previous controls
+    function changeSlide(n) {
+      showSlides(slideIndex += n);
+    }
+
+    // Thumbnail/dot image controls
+    function currentSlide(n) {
+      showSlides(slideIndex = n);
+    }
+
+    function showSlides(n) {
+      let slides = document.getElementsByClassName("slide");
+      let dots = document.getElementsByClassName("dot");
+
+      // Wrap around to the first or last slide
+      if (n > slides.length) { slideIndex = 1; }
+      if (n < 1) { slideIndex = slides.length; }
+
+      // Hide all slides
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+
+      // Remove active state from all dots
+      for (let i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+      }
+
+      // Show the current slide and highlight the active dot
+      slides[slideIndex - 1].style.display = "block";
+      dots[slideIndex - 1].className += " active";
+    }
+  </script>
+   <br>
+    <br>
+    <p>* Offer valid on qualifying purchases of Eligible Products (excludes carrier-connected purchases and Apple Upgrade purchases) from November 27, 2026, to November 30, 2026, at a Qualifying Location. Gift card values may vary by Eligible Product. Offer subject to availability. While supplies last. Qualifying purchases can receive a discount equal to the value of the Apple Gift Card (depending on their purchase) off the price of the Eligible Product, but will be charged for all items in their cart, including the Apple Gift Card. Additional restrictions apply. View full terms and conditions of offer here.
+    </p>
+    <p>1.Based on data from an Apple-conducted study of heart rate accuracy, during July and August 2026, utilizing commercially available best-selling wearables available as of June 2026. For more information, visit apple.com/HRAccuracy.</p>
+    <p>
+2.Apple Upgrade is a device leasing program available in the U.S. (excluding U.S. territories). Leases are provided by Klarna: subject to eligibility and credit approval, including final approval at checkout. To be eligible, you must be a U.S. resident, at least 18 years old (or the legal age in your state), have an accepted credit or debit card, and have an Apple Account. Additional eligibility criteria apply. Device must be in good condition upon return; damage fees may apply. For iPhone only: In order to lease an iPhone, you must select an eligible carrier (but you cannot use a prepaid carrier plan). Upgrades require entering into a new lease and are subject to eligibility and credit approval. Apple Upgrade is not available on refurbished devices or online at the following special stores: Apple Employee Purchase Plan; participating corporate Employee Purchase Programs; Apple at Work for small businesses or enterprises; Government, Education, or Veterans and Military Purchase Programs.
+    </p>
+    <p>To access and use all Apple Card features and products available only to Apple Card users, you must add Apple Card to Wallet on an iPhone or iPad that supports and has the latest version of iOS or iPadOS. Apple Card is subject to credit approval, available only for qualifying applicants in the United States, and issued by Goldman Sachs Bank USA, Salt Lake City Branch.</p>
+    <p>Apple Payments Services LLC, a subsidiary of Apple Inc., is a service provider of Goldman Sachs Bank USA for Apple Card and Savings accounts. Neither Apple Inc. nor Apple Payments Services LLC is a bank.</p>
+    <p>All communications from Apple and Goldman Sachs Bank USA about Apple Card (including transactional and marketing communications) and customer service support are available in English. Certain communications about Apple Card can be viewed in another language depending on your device language settings. If you reside in the U.S. Virgin Islands, American Samoa, Guam, Northern Mariana Islands, or U.S. Minor Outlying Islands, please call Goldman Sachs at 877-255-5923 with questions about Apple Card.</p>
+    <p>
+     Learn more about how Apple Card applications are evaluated at support.apple.com/kb/HT209218.
+    </p>
+    <p>A subscription is required for Apple Arcade, Apple Fitness+, Apple Music, and Apple TV.</p>
+    <p>More ways to shop: Find an Apple Store or other retailer near you. Or call 1-800-MY-APPLE (1-800-692-7753).</p>
+
+
+</body>
+
+</html>

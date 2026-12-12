@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Continuous Loop Slideshow</title>
+  <style>* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* The visible window of the slideshow */
+.slider {
+  width: 800px;
+  height: 400px;
+  margin: 50px auto;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* The strip holding all images side-by-side */
+.slides {
+  display: flex;
+  width: 400%; /* 100% per image (4 images total = 400%) */
+  animation: slideLoop 12s infinite ease-in-out;
+}
+
+.slides img {
+  width: 25%; /* 100% divided by 4 images = 25% */
+  height: 400px;
+  object-fit: cover;
+}
+
+/* Pause on hover (Optional) */
+.slider:hover .slides {
+  animation-play-state: paused;
+}
+
+/* Keyframes for 3 unique slides + 1 clone */
+@keyframes slideLoop {
+  0%, 25% {
+    transform: translateX(0%);
+  }
+  33%, 58% {
+    transform: translateX(-25%);
+  }
+  66%, 91% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(-75%); /* Lands on the clone, then resets instantly to 0% */
+  }
+}
+
+</style>
+</head>
+<body>
+
+  <div class="slider">
+    <div class="slides">
+      <!-- Your Slides -->
+      <img src="https://picsum.photos" alt="Slide 1">
+      <img src="https://picsum.photos" alt="Slide 2">
+      <img src="https://picsum.photos" alt="Slide 3">
+      
+      <!-- Clone of the first slide for a seamless loop -->
+      <img src="https://picsum.photos" alt="Slide 1 Clone">
+    </div>
+  </div>
+
+</body>
+</html>

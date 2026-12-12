@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="style.css">
+  <title>Entertainment</title>
+  <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" type="image/svg+xml">
+
+  <style>* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* The visible window of the slideshow */
+.slider {
+  width: 800px;
+  height: 400px;
+  margin: 50px auto;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* The strip holding all images side-by-side */
+.slides {
+  display: flex;
+  width: 400%; /* 100% per image (4 images total = 400%) */
+  animation: slideLoop 5s infinite ease-in-out;
+}
+
+.slides img {
+  width: 25%; /* 100% divided by 4 images = 25% */
+  height: 400px;
+  object-fit: cover;
+}
+
+/* Pause on hover (Optional) */
+.slider:hover .slides {
+  animation-play-state: paused;
+}
+
+/* Keyframes for 3 unique slides + 1 clone */
+@keyframes slideLoop {
+  0%, 25% {
+    transform: translateX(0%);
+  }
+  33%, 58% {
+    transform: translateX(-25%);
+  }
+  66%, 91% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(-75%); /* Lands on the clone, then resets instantly to 0% */
+  }
+}
+
+</style>
+</head>
+<body>
+    <div class="topnav">
+        <a href="homepage.html">Home</a>
+                <a href="about.html">About</a>
+         <a href="learnmoreIphone.html">Iphone</a>
+        <a href="learnmoreipad.html">Ipad</a>
+        <a href="learnmoremac.html">Mackbook</a>
+        <a href="EndlessEntertainment.html">Entertainment</a>
+                <a href="faq.html">FAQ</a>
+                        <a href="services.html">Support</a>
+        <a href="login.html">Login</a>
+         <button id="theme-toggle" aria-label="Toggle dark mode">🌙 Dark Mode</button>
+
+    </div>
+<script>
+    const toggleBtn = document.getElementById('theme-toggle');
+    const body = document.body;
+
+    // Check if the user previously chose dark mode
+    if (localStorage.getItem('theme') === 'dark') {
+      body.classList.add('dark-mode');
+      toggleBtn.textContent = '☀️ Light Mode';
+    }
+
+    // Listen for button clicks
+    toggleBtn.addEventListener('click', () => {
+      body.classList.toggle('dark-mode');
+
+      // Update button text and save preference
+      if (body.classList.contains('dark-mode')) {
+        toggleBtn.textContent = '☀️ Light Mode';
+        localStorage.setItem('theme', 'dark');
+      } else {
+        toggleBtn.textContent = '🌙 Dark Mode';
+        localStorage.setItem('theme', 'light');
+      }
+    });
+    </script>
+    <center>
+      <h1 style="font-size:100px">Meet the A-list of
+entertainment.</h1>
+<h2 style="font-size:20px">Award‑winning movies. Binge‑worthy shows. Your favorite music mastered in Spatial Audio. The most epic collection of mobile games. And the world’s largest library of 4K Ultra HD fitness content. The best entertainment and experiences live here — only on Apple.</h2>
+    </center>
+<iframe width="1181" height="664" src="https://www.youtube.com/embed/1XxNXkOHKZw" title="Apple Music. Made by Sound: Behind the new brand identity" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <center> <h1 style="font-size:100px"> Apple Music</h1></center>
+      <div class="slider" >
+    <div class="slides">
+      <!-- Your Slides -->
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/Features/v4/6e/cf/9c/6ecf9c16-8f6e-9b59-f01f-a108723b026f/fc6a0bc9-2302-4afd-9d48-40bf0a189d90.png/234x234SC.DN02.jpg?l=en-US" alt="Slide 1">
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e9/47/62/e9476206-f925-9e8d-4532-82cb3e09bfe1/542201d0-36b6-412d-8ddd-8ecf744e8e0c.png/234x234SC.DN02.jpg?l=en-US" alt="Slide 2">
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e9/47/62/e9476206-f925-9e8d-4532-82cb3e09bfe1/542201d0-36b6-412d-8ddd-8ecf744e8e0c.png/234x234SC.DN02.jpg?l=en-US" alt="Slide 3">
+      
+      <!-- Clone of the first slide for a seamless loop -->
+
+    </div>
+  </div>
+
+    <iframe width="1181" height="664" src="https://www.youtube.com/embed/cWN6EjlCfrw" title="Introducing Apple Fitness+ (official commercial video)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <center> <h1 style="font-size:100px"> Apple Fitness</h1></center>
+        <div class="slider" >
+    <div class="slides">
+      <!-- Your Slides -->
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d2/a0/eb/d2a0ebf6-997e-9fdd-bff7-026357f118e3/media-CO_KA_0131-9765862-Artwork-iOS-323639.png/419x236.jpg" alt="Slide 1">
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/e0/99/12/e099127b-1f55-7145-cb59-abb27ce67f92/media-DA_LJ_0133-9766178-Artwork-iOS-323667.png/419x236.jpg" alt="Slide 2">
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/5d/a3/5c/5da35c11-b0c5-e04e-b1eb-b886a8d60d33/media-CY_EF_0158-9765305-Artwork-iOS-323654.png/419x236.jpg" alt="Slide 3">
+      
+      <!-- Clone of the first slide for a seamless loop -->
+    </div>
+  </div>
+
+      <iframe width="1181" height="664" src="https://www.youtube.com/embed/AaEy1f2Dgys" title="Nocturne — Official Trailer | Apple TV" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+       <center> <h1 style="font-size:100px"> Apple Tv</h1></center>
+  <div class="slider" >
+    <div class="slides">
+      <!-- Your Slides -->
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/dgzoX-w3RJNBmMjLzFCfpw/419x236.jpg" alt="Slide 1">
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/eH7m7iHp2-a19oDKBT3U_Q/419x236.jpg" alt="Slide 2">
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/b-b9eb0IET479YbfP-t1cA/419x236.jpg" alt="Slide 3">
+      
+      <!-- Clone of the first slide for a seamless loop -->
+      <img src="https://is1-ssl.mzstatic.com/image/thumb/mC-UyW1cipLoY_ymYMB6Ng/419x236.jpg" alt="Slide 1 Clone">
+       <img src="https://is1-ssl.mzstatic.com/image/thumb/gD2nkS48TPHC5Q2pgbWFaA/419x236.jpg" alt="Slide 2 Clone">
+        <img src="https://is1-ssl.mzstatic.com/image/thumb/U9-SYh_2jKtYnfk0-zciDA/419x236.jpg" alt="Slide 3 Clone">
+    </div>
+  </div>
+<p>New subscribers only. $14.99/month after free trial. Apple TV subscription does not include third-party branded subscription services or content available for rental or purchase in the Apple TV app. Plan automatically renews until cancelled. Terms apply.</p>
+<p>Not all Apple Music content is available in Spatial Audio.</p>
+<p>New subscribers to Individual or Family plans only. To receive three months free, offer must be redeemed on iPhone, iPad, Mac, or Apple Vision Pro. Offer valid December 7, 2026–January 6, 2027. Other new subscribers receive one month free. $11.99/month (Individual plan) or $19.99/month (Family plan) after free trial. Plan automatically renews until cancelled. Family plan requires Family Sharing. See apple.com/family-sharing for more information. Terms apply.</p>
+<p>Apple Fitness+ requires iPhone 8 or later or Apple Watch Series 3 or later paired with iPhone 6s or later. New subscribers only. $9.99/month after trial. Plan automatically renews until cancelled. Terms apply.</p>
+<p>New subscribers only. $12.99/month after free trial. Plan automatically renews until cancelled. Terms apply.</p>
+<p>The Apple One free trial includes only services that you are not currently using through a free trial or a subscription. Plan automatically renews after trial until cancelled.</p>
+</body>
+</html>

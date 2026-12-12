@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Apple </title>
+    <link rel="stylesheet" href="style.css">
+     <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+         img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="topnav">
+        <a href="homepage.html">Home</a>
+                <a href="about.html">About</a>
+        <a href="services.html">Support</a>
+         <a href="learnmoreIphone.html">Iphone</a>
+        <a href="learnmoreipad.html">Ipad</a>
+        <a href="learnmoremac.html">Mackbook</a>
+                <a href="faq.html">FAQ</a>
+        <a href="login.html">Login</a>
+         <button id="theme-toggle" aria-label="Toggle dark mode">🌙 Dark Mode</button>
+    </div>
+    <h1>FAQ</h1>
+    <h2>How do I reset my Apple Account password?</h2>
+    <h4>You can manage sign-in details, unlock disabled accounts, or reset forgotten credentials directly via Apple Account Support</h4>
+    <br>
+    <br>
+    <h2>How do I check my device warranty or repair coverage?</h2>
+    <h4>Log in with your Apple Account on the support portal or use the free Apple Support app to verify your active coverage and start a repair.</h4>
+    <br>
+    <br>
+    <h2>How do I track, change, or return an online order?</h2>
+    <h4>Review your delivery window, modify shipping addresses, or check return policies through the Apple Online Store Help</h4>
+    <img src="https://cdn.thebrandingjournal.com/wp-content/uploads/2016/05/apple_new_store_visual_identity_campaign_the_branding_journal_5.jpg">
+    <h2>How do I get my Apple device repaired or serviced?</h2>
+    <h4>You can start a repair or check your coverage status through Official Apple Support or by visiting an Apple Store or Apple Authorised Service Provider. AppleCare plans cover accidental damage, drops, spills, and loss or theft depending on the tier chosen.</h4>
+    <br>
+    <h2>How do I set up a new iPhone or iPad?</h2>
+    <h4>Turn on your device, choose your display preferences, and use Quick Start to wirelessly transfer apps and data from a nearby device or sign in with your Apple Account.</h4>
+    <br>
+    <h2>Where can I download the Apple Support app?</h2>
+    <h3>You can get personalized product troubleshooting, check subscriptions, and locate repair providers by downloading the free app from the App Store.</h3>
+    
+
+
+  <script>
+    const toggleBtn = document.getElementById('theme-toggle');
+    const body = document.body;
+
+    // Check if the user previously chose dark mode
+    if (localStorage.getItem('theme') === 'dark') {
+      body.classList.add('dark-mode');
+      toggleBtn.textContent = '☀️ Light Mode';
+    }
+
+    // Listen for button clicks
+    toggleBtn.addEventListener('click', () => {
+      body.classList.toggle('dark-mode');
+
+      // Update button text and save preference
+      if (body.classList.contains('dark-mode')) {
+        toggleBtn.textContent = '☀️ Light Mode';
+        localStorage.setItem('theme', 'dark');
+      } else {
+        toggleBtn.textContent = '🌙 Dark Mode';
+        localStorage.setItem('theme', 'light');
+      }
+    });
+  </script>
+
+</body>
+
+</html>

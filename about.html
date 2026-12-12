@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Apple </title>
+    <link rel="stylesheet" href="style.css">
+     <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <div class="topnav">
+        <a href="homepage.html">Home</a>
+        <a href="about.html">About</a>
+         <a href="learnmoreIphone.html">Iphone</a>
+        <a href="learnmoreipad.html">Ipad</a>
+        <a href="learnmoremac.html">Mackbook</a>
+                <a href="faq.html">FAQ</a>
+                <a href="services.html">Support</a>
+                        <a href="login.html">Login</a>
+                <a href="EndlessEntertainment.html">Entertainment</a>
+         <button id="theme-toggle" aria-label="Toggle dark mode">🌙 Dark Mode</button>
+    </div>
+    <h1>About Us</h1>
+    <p>This website was created by Manish Vinoth
+    </p>
+    <p>A coder from Codingal. This was the final and summarised project of what he learned in Codingal unit of HTML, JS, and CSS. </p>
+    <p>This website was inspired by Apple.com a shop for tecnology. </p>
+    <p>Why the coder was inspired by this website?</p>
+    <p>The coder was inspired from this website because it showed easy but nice stylings, also the animations and sliders was also catchy. So that it why The Coder Manish created this website.</p>
+    <p>A few words from the coder!!!</p>
+    <p>I was so excited to create this website because it was just amusing and detailed, when it finished I was starting to see that my work paid off because of how catchy and easy it was to code.</p>
+
+
+
+  <script>
+    const toggleBtn = document.getElementById('theme-toggle');
+    const body = document.body;
+
+    // Check if the user previously chose dark mode
+    if (localStorage.getItem('theme') === 'dark') {
+      body.classList.add('dark-mode');
+      toggleBtn.textContent = '☀️ Light Mode';
+    }
+
+    // Listen for button clicks
+    toggleBtn.addEventListener('click', () => {
+      body.classList.toggle('dark-mode');
+
+      // Update button text and save preference
+      if (body.classList.contains('dark-mode')) {
+        toggleBtn.textContent = '☀️ Light Mode';
+        localStorage.setItem('theme', 'dark');
+      } else {
+        toggleBtn.textContent = '🌙 Dark Mode';
+        localStorage.setItem('theme', 'light');
+      }
+    });
+  </script>
+
+</body>
+
+</html>
